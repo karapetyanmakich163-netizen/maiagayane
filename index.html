@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Գայանե Հայրապետյան</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#050505,#1a1a1a,#3b0000);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+    padding:20px;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    width:650px;
+    height:650px;
+    background:rgba(255,0,0,.12);
+    border-radius:50%;
+    filter:blur(120px);
+    animation:bg 8s infinite alternate;
+}
+
+@keyframes bg{
+    from{transform:translate(-120px,-80px);}
+    to{transform:translate(180px,120px);}
+}
+
+.sms{
+    width:480px;
+    max-width:95%;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    color:#fff;
+    padding:35px;
+    border-radius:30px;
+    position:relative;
+    box-shadow:0 0 40px rgba(255,0,0,.35);
+    border:1px solid rgba(255,255,255,.15);
+    animation:show .8s ease;
+    z-index:5;
+}
+
+.sms::after{
+    content:"";
+    position:absolute;
+    right:-10px;
+    bottom:18px;
+    width:24px;
+    height:24px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    transform:rotate(45deg);
+}
+
+.name{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    color:#ff4747;
+    margin-bottom:15px;
+    text-shadow:0 0 15px red;
+}
+
+.title{
+    text-align:center;
+    font-size:22px;
+    color:#ffffff;
+    margin-bottom:25px;
+}
+
+.info{
+    line-height:2;
+    font-size:18px;
+}
+
+.badge{
+    color:#ff5252;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.line{
+    width:100%;
+    height:1px;
+    background:rgba(255,255,255,.2);
+    margin:20px 0;
+}
+
+.status{
+    margin-top:20px;
+    background:rgba(255,0,0,.15);
+    border-left:4px solid #ff3b3b;
+    border-radius:15px;
+    padding:15px;
+    font-size:18px;
+}
+
+@keyframes show{
+    from{
+        opacity:0;
+        transform:translateY(40px) scale(.9);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sms">
+
+<div class="name">👤 Գայանե Հայրապետյան</div>
+
+<div class="title">🎭 Mafia is here խաղի անդամ</div>
+
+<div class="line"></div>
+
+<div class="info">
+🚨 Նկատողություններ՝ <span class="badge">0</span><br><br>
+
+🎮 Մասնակցած խաղեր՝ <span class="badge">0</span>
+</div>
+
+<div class="status">
+✅ Դուք համարվում եք <b>ակտիվ անդամ</b>, քանի որ չունեք բաց թողնված խաղ։
+</div>
+
+</div>
+
+</body>
+</html>
